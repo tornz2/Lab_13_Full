@@ -9,8 +9,8 @@
 
 ## 2. Условие задачи
 
-![Условие задачи 1-я часть](source/lab12_1.png)
-![Условие задачи 2-я часть](source/lab12_2.png)
+![Условие задачи 1-я часть](source/lab13_1.png)
+![Условие задачи 2-я часть](source/lab13_2.png)
 
 ---
 
@@ -18,7 +18,7 @@
 
 * **Блок-схема Main:**
   <p align="center">
-  <img src="source/12_main.svg" alt="Main:" width="400">
+  <img src="source/13_main.svg" alt="Main:" width="400">
 </p>
 
 ---
